@@ -15,6 +15,8 @@ dependencyRegistrar.RegisterDependencies(builder);
 // NitroxServer.ServerAutoFacRegistrar.RegisterDependencies(ContainerBuilder containerBuilder)
 RegisterWorld(containerBuilder);
 
+// NitroxServer.Serialization.World.WorldPersistence.Load()
+
 ```
 
 ```
